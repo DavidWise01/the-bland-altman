@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1869
+slug  : the-bland-altman
+seal  : 4059fdd49b303aa1a66801f8ceb8f9040695da72aeb8d691d51a2dde453e64a7
+prev  : 2a02130ed084138d23081c95728319b5b0c7b3153952196a668e04c0b28701e5
+link  : 93778e436485656a148236bac4facd450e924ecac628e9a5dee656ca1c9ba173
+head  : 59d320fb12b80b358c1078a985f2c9c38e80307bb8ed4bee318cd9664e66b7fd
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
